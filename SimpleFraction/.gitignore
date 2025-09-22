@@ -1,0 +1,12 @@
+# Fichiers de compilation
+target/
+*.class
+
+# IDEs
+*.iml
+.idea/
+.vscode/
+
+# Fichiers temporaires
+*.log
+*.tmp
