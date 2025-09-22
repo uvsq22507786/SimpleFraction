@@ -194,45 +194,58 @@ Pour répondre à ces questions, vous devez effectuer les recherches documentair
 
 1. Quel OS et quel shell de commande utilisez-vous ?
     > Répondre ici
+    bash
 1. Quelle commande permet d'obtenir de l'aide ?
 Donnez un exemple.
     ```bash
     # Répondre ici
+    help
+    help kill
     ```
 1. Donnez la ou les commandes shell permettant de
     1. afficher les fichiers d'un répertoire triés par taille (taille affichée lisiblement)
         ```bash
         # Répondre ici
+        ls -S -s
         ```
     1. compter le nombre de ligne d'un fichier
         ```bash
         # Répondre ici
+        wc -l fichier
         ```
     1. afficher les lignes du fichier `Main.java` contenant la chaîne `uneVariable`
         ```bash
         # Répondre ici
+        grep "uneVariable" Main.java
         ```
     1. afficher récursivement les fichiers `.java` contenant la chaîne `uneVariable`
         ```bash
         # Répondre ici
+        grep -r --include="*.java" "uneVariable"
         ```
     1. trouver les fichiers (pas les répertoires) nommés `README.md` dans une arborescence de répertoires
         ```bash
         # Répondre ici
+        find .-type f -name "README.md"
         ```
     1. afficher les différences entre deux fichiers textes
         ```bash
         # Répondre ici
+        diff ficher1 ficher2
         ```
 1. Expliquez en une ou deux phrases le rôle de ces commandes et dans quel contexte elles peuvent être utiles pour un développeur.
     * `ssh`
         > Répondre ici
+        etablir une connexion securisee avec un server distant en ligne de commande
     * `screen`/`tmux`
         > Répondre ici
+        ouvrir plusieur session dans un seul terminal et les garder actives apres deconnexion
     * `curl`/[HTTPie](https://httpie.org/)
         > Répondre ici
+        envoyer des requetes HTTP depuis la ligne de commande
     * [jq](https://stedolan.github.io/jq/)
         > Répondre ici
+        outils en ligne de commande pour analyser et filtrer et manipuler les donnees sous format JSON
 
 ### Découverte de votre *IDE*
 Dans cet exercice, vous expliquerez en quelques phrases comment vous réalisez les actions ci-dessous dans votre IDE.
@@ -241,27 +254,41 @@ Pour réaliser cette exercice, vous devez bien évidemment vous reporter à la d
 
 1. Quels IDE ou éditeurs de texte utilisez-vous pour le développement Java ?
     > Répondre ici
-
+    Visual Studio Code
     Pour la suite, ne considérez que l'un de vos choix.
 1. Comment vérifier/définir que l'encodage utilisé est *UTF-8* ?
     > Répondre ici
+    C'est afficher au bas a la droite de la fenetre de VScode. On peut l'appuier pour reouvrir ou resauvegarder le ficher avec un autre encodage
 1. Comment choisir le JDK à utiliser dans un projet ?
     > Répondre ici
+    La commande "Java: Configure Java Runtime" dans la palette de commandes
 1. Comment préciser la version Java des sources dans un projet ?
     > Répondre ici
+    on peut modifier le ficiher settings.json
 1. Comment ajouter une bibliothèque externe dans un projet ?
     > Répondre ici
+    ajouter dans la partie "dependencies" dans pom.xml
 1. Comment reformater un fichier source Java ?
     > Répondre ici
+    depuis le fichier settings.json
 1. Comment trouver la déclaration d'une variable ou méthode ?
     > Répondre ici
+    Le bouton search a la barre gauche de VS Code
 1. Comment insérer un bloc de code prédéfini (*snippet*) ?
     > Répondre ici
+    taper une partie de snippet puis appuier Tab
 1. Comment renommer une classe dans l'ensemble du projet ?
     > Répondre ici
+    Le bouton search a la barre gauche de VS Code permet aussi de renommer (remplacer) toutes les occurances
 1. Comment exécuter le programme en lui passant un paramètre en ligne de commande ?
     > Répondre ici
+    java fr.uvsq.fraction.Main param1 param2 ....
 1. Comment déboguer le programme en visualisant le contenu d'une ou plusieurs variables ?
     > Répondre ici
+    placer un breakpoint (mode debug de VS Code dans la barre gauche)
 1. Quels paramètres ou fonctionnalités vous semblent particulièrement importants/utiles pour le développement Java ?
     > Répondre ici
+    -formatage automatique
+    -snippets pour coder plus rapidement
+    -debugger
+    -Choisir version de JDK
