@@ -2,7 +2,9 @@ package fr.uvsq.fraction;
 
 public class Main {
     public static void main(String[] args) {
-        Fraction f = new Fraction();
-        System.out.println(f.toString());
+        Number aNumber = java.math.BigDecimal.ONE;
+        Number anotherNumber = new Fraction(1, 2);
+        assert java.lang.Math.abs(aNumber.doubleValue() + anotherNumber.doubleValue() - 1.5) < 1E-8 : "test fail";
+        System.out.println("All good");
     }
 }
